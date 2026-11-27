@@ -220,6 +220,19 @@
       "mode": "standalone",
       "iconUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/icons/thodtalk.svg",
       "artworkUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/thodtalk.svg"
+    },
+    {
+      "id": "thod3d",
+      "name": "Thod3D",
+      "kind": "3D-редактор",
+      "description": "Редактирование моделей для 3D-печати. Корпуса, отверстия, импорт и экспорт STL и 3MF, локальный ИИ.",
+      "repository": "ThodProd/Thod3D",
+      "category": "Графика",
+      "icon": "library",
+      "mode": "standalone",
+      "primaryLanguage": "Rust",
+      "artworkUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/thod3d.svg",
+      "iconUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/icons/thod3d.svg"
     }
   ]
 }
