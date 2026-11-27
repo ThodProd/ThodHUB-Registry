@@ -93,7 +93,7 @@
     },
     {
       "id": "thodclip",
-      "primaryLanguage": "C#",
+      "primaryLanguage": "Rust",
       "name": "ThodClip",
       "description": "Вся история буфера и скриншотов под рукой. Поиск, календарь, закрепление и копирование обратно.",
       "repository": "ThodProd/ThodClip",
