@@ -225,7 +225,7 @@
       "id": "thod3d",
       "name": "Thod3D",
       "kind": "3D-редактор",
-      "description": "Редактирование моделей для 3D-печати. Корпуса, отверстия, импорт и экспорт STL и 3MF, локальный ИИ.",
+      "description": "Моделирование для 3D-печати. Вырезы со слоями, срезы, STL/OBJ/3MF и локальный ИИ.",
       "repository": "ThodProd/Thod3D",
       "category": "Графика",
       "icon": "library",
