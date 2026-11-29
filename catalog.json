@@ -233,6 +233,19 @@
       "primaryLanguage": "Rust",
       "artworkUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/thod3d.svg",
       "iconUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/icons/thod3d.svg"
+    },
+    {
+      "id": "thodtree",
+      "name": "ThodTree",
+      "kind": "Анализатор папок",
+      "description": "Показывает размеры файлов и папок в виде дерева. Помогает найти крупные файлы на диске.",
+      "repository": "ThodProd/ThodTree",
+      "category": "Система",
+      "icon": "monitor",
+      "mode": "standalone",
+      "primaryLanguage": "Rust",
+      "artworkUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/thodtree.svg",
+      "iconUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/icons/thodtree.svg"
     }
   ]
 }
