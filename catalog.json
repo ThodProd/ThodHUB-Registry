@@ -246,6 +246,19 @@
       "primaryLanguage": "Rust",
       "artworkUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/thodtree.svg",
       "iconUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/icons/thodtree.svg"
+    },
+    {
+      "id": "thodcleaner",
+      "primaryLanguage": "Rust",
+      "name": "ThodCleaner",
+      "description": "Очистка мусора, удаление рекламного ПО и проверка автозагрузки, реестра и браузеров с резервными копиями и карантином.",
+      "repository": "ThodProd/ThodCleaner",
+      "category": "Система",
+      "icon": "monitor",
+      "mode": "standalone",
+      "artworkUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/thodcleaner.svg",
+      "kind": "Очистка и защита",
+      "iconUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/icons/thodcleaner.svg"
     }
   ]
 }
