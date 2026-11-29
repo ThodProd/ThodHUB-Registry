@@ -259,6 +259,32 @@
       "artworkUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/thodcleaner.svg",
       "kind": "Очистка и защита",
       "iconUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/icons/thodcleaner.svg"
+    },
+    {
+      "id": "thodzip",
+      "primaryLanguage": "Rust",
+      "name": "ThodZIP",
+      "kind": "Архивы",
+      "description": "Создание и распаковка ZIP, 7Z и TAR. Шифрование AES-256, проверка целостности и команды в Проводнике.",
+      "repository": "ThodProd/ThodZIP",
+      "category": "Система",
+      "icon": "library",
+      "mode": "standalone",
+      "artworkUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/thodzip.svg",
+      "iconUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/icons/thodzip.svg"
+    },
+    {
+      "id": "thodslim",
+      "primaryLanguage": "C#",
+      "name": "ThodSlim",
+      "kind": "Сжатие фото и видео",
+      "description": "Бережное сжатие фото и видео, поиск повторов и очистка библиотеки без изменения оригиналов.",
+      "repository": "ThodProd/ThodSlim",
+      "category": "Медиа",
+      "icon": "library",
+      "mode": "embedded",
+      "artworkUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/thodslim.svg",
+      "iconUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/icons/thodslim.svg"
     }
   ]
 }
