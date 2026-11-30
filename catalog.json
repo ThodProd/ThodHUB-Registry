@@ -265,13 +265,13 @@
       "primaryLanguage": "Rust",
       "name": "ThodZIP",
       "kind": "Архивы",
-      "description": "Создание и распаковка ZIP, 7Z и TAR, самораспаковывающиеся ZIP-архивы, шифрование AES-256 и проверка целостности. Команды Проводника можно вывести отдельно или в подменю ThodZIP. Для редких форматов поддерживается установленный 7-Zip.",
+      "description": "Создание и распаковка ZIP, 7Z и TAR, включая самораспаковывающиеся ZIP. Создание RAR через WinRAR, проверка целостности и команды в Проводнике.",
       "repository": "ThodProd/ThodZIP",
       "category": "Система",
       "icon": "library",
       "mode": "standalone",
       "artworkUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/thodzip.svg",
-      "iconUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/icons/thodzip.svg"
+      "iconUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/icons/thodzip.svg?v=2"
     },
     {
       "id": "thodslim",
