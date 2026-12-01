@@ -285,6 +285,19 @@
       "mode": "embedded",
       "artworkUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/thodslim.svg",
       "iconUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/icons/thodslim.svg"
+    },
+    {
+      "id": "thodnet",
+      "primaryLanguage": "Rust",
+      "name": "ThodNet",
+      "description": "???? ? ????? ??????? ??????????: ????????, ??????, ?????????? ? ?????????? ?????.",
+      "repository": "ThodProd/ThodNet",
+      "category": "????",
+      "icon": "monitor",
+      "mode": "standalone",
+      "artworkUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/thodnet.svg",
+      "kind": "??????? ???????",
+      "iconUrl": "https://raw.githubusercontent.com/ThodProd/ThodHUB-Registry/main/assets/icons/thodnet.svg"
     }
   ]
 }
