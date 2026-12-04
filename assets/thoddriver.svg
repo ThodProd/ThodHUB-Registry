@@ -1,8 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="Обновление драйверов">
-  <rect width="800" height="420" fill="#F2F6FC"/>
-  <circle cx="400" cy="210" r="150" fill="#E2ECFA"/>
-  <path d="M330 114h140v57l40 40v79l-40 40v-24H330v24l-40-40v-79l40-40v-57Z" fill="#3676E8"/>
-  <rect x="359" y="166" width="82" height="100" rx="8" fill="#F2F6FC"/>
-  <path d="M376 192h48m-48 24h48m-48 24h31" stroke="#3676E8" stroke-width="10" stroke-linecap="round"/>
-  <path d="M400 54v60M400 306v60M236 210h94M470 210h94M284 94l42 42M474 284l42 42M516 94l-42 42M326 284l-42 42" stroke="#60728B" stroke-width="14" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="ThodDriver">
+  <defs>
+    <radialGradient id="tdGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#EE322E" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#EE322E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tdTile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2B2B30"/>
+      <stop offset="1" stop-color="#141417"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="#141416"/>
+  <ellipse cx="300" cy="210" rx="260" ry="220" fill="url(#tdGlow)"/>
+  <g transform="translate(170 90)">
+    <rect width="240" height="240" rx="54" fill="url(#tdTile)" stroke="#565660" stroke-width="2" stroke-opacity="0.5"/>
+    <circle cx="120" cy="120" r="92" fill="none" stroke="#EE322E" stroke-opacity="0.10" stroke-width="10"/>
+    <circle cx="120" cy="120" r="84" fill="none" stroke="#EE322E" stroke-width="15" stroke-linecap="round"
+            stroke-dasharray="440 88" transform="rotate(-90 120 120)"/>
+    <circle cx="120" cy="120" r="75" fill="#19191C"/>
+    <rect x="80" y="82" width="80" height="25" rx="12.5" fill="#F3F6FB"/>
+    <rect x="108" y="82" width="25" height="76" rx="12.5" fill="#F3F6FB"/>
+  </g>
+  <text x="460" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="47" font-weight="650" fill="#F3F6FB">ThodDriver</text>
+  <rect x="462" y="216" width="62" height="4" rx="2" fill="#EE322E"/>
+  <text x="460" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#A0A3AC">Драйверы устройств и игровые компоненты</text>
 </svg>
